@@ -44,4 +44,4 @@ Each project folder contains:
 ## 📫 Contact
 
 - GitHub: [@amod01](https://github.com/amod01)
-- Email: amod@email.com
+- Email: arjanlamichhane@gmail.com
